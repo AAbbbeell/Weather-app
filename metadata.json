@@ -1,0 +1,9 @@
+{
+  "name": "Weather Tracker",
+  "description": "An adaptive, location-aware weather application with personalized UI themes, custom alerts, activity-based scoring, outfit suggestions, and AI-powered daily greetings.",
+  "requestFramePermissions": [
+    "android.permission.ACCESS_FINE_LOCATION",
+    "android.permission.ACCESS_COARSE_LOCATION"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
